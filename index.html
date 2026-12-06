@@ -2,29 +2,400 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>KidsBenkyo</title>
-    <meta name="description" content="KidsBenkyo, a language-learning app for young children." />
-    <!-- Self-contained on purpose: no scripts, cookies, trackers, fonts or other outside resources. -->
-    <style>
-      body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif; color: #1f2933; background: #fffdf7; line-height: 1.6; }
-      main { max-width: 640px; margin: 0 auto; padding: 48px 20px; }
-      h1 { margin: 0 0 8px; font-size: 32px; }
-      p { margin: 0 0 16px; }
-      ul { padding-left: 20px; }
-      a { color: #1d6fb8; }
-      footer { margin-top: 48px; color: #616e7c; font-size: 13px; }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>KidsBenkyo · First words in 9 languages for children aged 2–6</title>
+    <meta name="description" content="KidsBenkyo helps children aged 2 to 6 learn their first words in 9 languages with bright pictures, native recordings and playful games. No ads, no accounts." />
+    <meta name="theme-color" content="#4FA8F0" />
+    <link rel="canonical" href="https://kidsbenkyo.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://kidsbenkyo.github.io/" />
+    <link rel="alternate" hreflang="ja" href="https://kidsbenkyo.github.io/?lang=ja" />
+    <link rel="alternate" hreflang="zh" href="https://kidsbenkyo.github.io/?lang=zh" />
+    <link rel="alternate" hreflang="ko" href="https://kidsbenkyo.github.io/?lang=ko" />
+    <link rel="alternate" hreflang="es" href="https://kidsbenkyo.github.io/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://kidsbenkyo.github.io/?lang=fr" />
+    <link rel="alternate" hreflang="de" href="https://kidsbenkyo.github.io/?lang=de" />
+    <link rel="alternate" hreflang="vi" href="https://kidsbenkyo.github.io/?lang=vi" />
+    <link rel="alternate" hreflang="ar" href="https://kidsbenkyo.github.io/?lang=ar" />
+    <link rel="alternate" hreflang="x-default" href="https://kidsbenkyo.github.io/" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KidsBenkyo" />
+    <meta property="og:title" content="KidsBenkyo · First words in 9 languages" />
+    <meta property="og:description" content="Picture word lessons, native recordings and playful games in 9 languages for children aged 2 to 6." />
+    <meta property="og:url" content="https://kidsbenkyo.github.io/" />
+    <meta property="og:image" content="https://kidsbenkyo.github.io/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="500" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Everything is served from this site: no trackers, analytics, cookies, ads or outside resources. -->
+    <link rel="preload" href="assets/fonts/fredoka-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "KidsBenkyo",
+        "operatingSystem": "Android",
+        "applicationCategory": "EducationalApplication",
+        "description": "Picture word lessons, native recordings and playful games in 9 languages for children aged 2 to 6.",
+        "inLanguage": ["ar", "zh", "en", "fr", "de", "ja", "ko", "es", "vi"],
+        "url": "https://kidsbenkyo.github.io/"
+      }
+    </script>
   </head>
   <body>
-    <main>
-      <h1>KidsBenkyo</h1>
-      <p>A language-learning app for young children and their parents.</p>
-      <p lang="ja">小さなお子さまと保護者のための語学学習アプリです。</p>
-      <ul>
-        <li><a href="privacy-policy/">Privacy Policy</a> ／ <a href="privacy-policy/#ja" lang="ja">プライバシーポリシー</a></li>
-      </ul>
-      <footer>Contact: <a href="mailto:kidsbenkyo@gmail.com">kidsbenkyo@gmail.com</a></footer>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="nav" id="top">
+      <div class="nav__inner">
+        <a class="wordmark wordmark--sm" href="#top" aria-label="KidsBenkyo">
+          <span>K</span><span>i</span><span>d</span><span>s</span><span>B</span><span>e</span><span>n</span><span>k</span><span>y</span><span>o</span>
+        </a>
+        <nav class="nav__links" aria-label="Sections">
+          <a href="#try" data-i18n="nav.try">Try it</a>
+          <a href="#lessons" data-i18n="nav.lessons">Lessons</a>
+          <a href="#games" data-i18n="nav.games">Games</a>
+          <a href="#parents" data-i18n="nav.parents">For parents</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        </nav>
+        <div class="lang-menu" id="lang-menu">
+          <button class="lang-menu__btn" type="button" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-list">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2H8c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16ZM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.4 6.7 8 8Zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6Zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4h-3.4Z"/></svg>
+            <span id="lang-current">English</span>
+            <svg class="lang-menu__caret" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="m7 10 5 5 5-5z"/></svg>
+          </button>
+          <ul class="lang-menu__list" id="lang-list" hidden>
+            <li><a href="?lang=en" data-lang="en" lang="en" hreflang="en">English</a></li>
+            <li><a href="?lang=ja" data-lang="ja" lang="ja" hreflang="ja">日本語</a></li>
+            <li><a href="?lang=zh" data-lang="zh" lang="zh" hreflang="zh">中文</a></li>
+            <li><a href="?lang=ko" data-lang="ko" lang="ko" hreflang="ko">한국어</a></li>
+            <li><a href="?lang=es" data-lang="es" lang="es" hreflang="es">Español</a></li>
+            <li><a href="?lang=fr" data-lang="fr" lang="fr" hreflang="fr">Français</a></li>
+            <li><a href="?lang=de" data-lang="de" lang="de" hreflang="de">Deutsch</a></li>
+            <li><a href="?lang=vi" data-lang="vi" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="?lang=ar" data-lang="ar" lang="ar" hreflang="ar" dir="rtl">العربية</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="sky" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="cloud cloud--1"></div>
+          <div class="cloud cloud--2"></div>
+          <div class="cloud cloud--3"></div>
+          <div class="cloud cloud--4"></div>
+        </div>
+
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <h1 class="wordmark wordmark--hero" aria-label="KidsBenkyo">
+              <span>K</span><span>i</span><span>d</span><span>s</span><span>B</span><span>e</span><span>n</span><span>k</span><span>y</span><span>o</span>
+            </h1>
+            <p class="tagline" data-i18n="hero.tagline">Learn · Play · Grow</p>
+            <h2 class="hero__title" id="hero-title" data-i18n="hero.title">First words, in nine languages.</h2>
+            <p class="hero__lead" data-i18n="hero.lead">Bright pictures, real native recordings and playful games help children aged 2 to 6 learn their first words, in a new language or in their family's own.</p>
+
+            <div class="hello" aria-live="polite">
+              <button class="hello__btn" type="button" id="hello-btn">
+                <span class="hello__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M3 10v4a1 1 0 0 0 1 1h3l4 4V5L7 9H4a1 1 0 0 0-1 1Zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-9.2v2.1a7 7 0 0 1 0 14.2v2.1a9 9 0 0 0 0-18.4Z"/></svg>
+                </span>
+                <span class="hello__word" id="hello-word">Hello</span>
+                <span class="hello__lang" id="hello-lang">English</span>
+              </button>
+              <span class="hello__hint" data-i18n="hero.helloHint">Tap to hear it</span>
+            </div>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#try" data-i18n="hero.cta">Try a lesson now</a>
+              <span class="btn btn--soon" role="note">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M17.6 9.48 19.44 6.3a.38.38 0 0 0-.66-.38l-1.86 3.22a11.4 11.4 0 0 0-9.84 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg>
+                <span data-i18n="hero.soon">Coming soon to Google Play</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="hero__stage" aria-hidden="true">
+            <img class="sticker s1" data-depth="0.9" src="assets/img/cut/space_rocket.webp" alt="" width="256" height="256" />
+            <img class="sticker s2" data-depth="0.5" src="assets/img/cut/ocean_whale.webp" alt="" width="256" height="256" />
+            <img class="sticker s3" data-depth="0.7" src="assets/img/cut/fruits_strawberry.webp" alt="" width="256" height="256" />
+            <img class="sticker s4" data-depth="0.4" src="assets/img/cut/animals_lion.webp" alt="" width="256" height="256" />
+            <img class="sticker s5" data-depth="0.8" src="assets/img/cut/transport_hot_air_balloon.webp" alt="" width="256" height="256" />
+            <img class="sticker s6" data-depth="0.6" src="assets/img/cut/insects_butterfly.webp" alt="" width="256" height="256" />
+            <div class="phone phone--hero" data-depth="0.15">
+              <div class="phone__screen">
+                <img class="shot is-on" data-shot="01_lesson" src="assets/img/shots/en/01_lesson.webp" alt="" width="540" height="960" />
+                <img class="shot" data-shot="03_play_and_learn" src="assets/img/shots/en/03_play_and_learn.webp" alt="" width="540" height="960" loading="lazy" />
+                <img class="shot" data-shot="04_adventure_run_ride" src="assets/img/shots/en/04_adventure_run_ride.webp" alt="" width="540" height="960" loading="lazy" />
+                <img class="shot" data-shot="07_lesson_ocean" src="assets/img/shots/en/07_lesson_ocean.webp" alt="" width="540" height="960" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <svg class="hills" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="#8EDB72" d="M0 120C180 60 360 40 560 90s420 90 620 40 220-60 260-70v230H0Z" />
+          <path fill="#5FC35A" d="M0 160c220-60 420-50 640 0s440 50 800-20v80H0Z" />
+        </svg>
+      </section>
+
+      <!-- TRUST STRIP -->
+      <section class="strip" aria-label="Highlights">
+        <ul class="strip__list">
+          <li><span class="dot dot--red" aria-hidden="true"></span><span data-i18n="strip.ads">No ads</span></li>
+          <li><span class="dot dot--blue" aria-hidden="true"></span><span data-i18n="strip.accounts">No accounts</span></li>
+          <li><span class="dot dot--green" aria-hidden="true"></span><span data-i18n="strip.offline">Works offline</span></li>
+          <li><span class="dot dot--orange" aria-hidden="true"></span><span data-i18n="strip.gate">Parent gate &amp; PIN</span></li>
+          <li><span class="dot dot--purple" aria-hidden="true"></span><span data-i18n="strip.ages">Ages 2–6</span></li>
+        </ul>
+      </section>
+
+      <!-- TRY IT -->
+      <section class="section try" id="try" aria-labelledby="try-title">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="try.eyebrow">Try it right here</p>
+          <h2 id="try-title" data-i18n="try.title">Tap a picture. Hear a native speaker.</h2>
+          <p class="section__lead" data-i18n="try.lead">These are the real recordings from the app. Choose a language, then tap a picture.</p>
+        </div>
+
+        <div class="lang-chips reveal" role="radiogroup" aria-label="Language to hear" id="lang-chips"></div>
+
+        <div class="try__grid">
+          <div class="stage reveal" id="stage" style="--accent:#EF4444">
+            <div class="stage__burst" aria-hidden="true"></div>
+            <img class="stage__img" id="stage-img" src="assets/img/cut/fruits_apple.webp" alt="" width="256" height="256" />
+            <div class="stage__text" aria-live="polite">
+              <p class="stage__word" id="stage-word" lang="ja">りんご</p>
+              <p class="stage__rom" id="stage-rom">Ringo</p>
+              <p class="stage__meaning" id="stage-meaning">Apple</p>
+            </div>
+            <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="stage__actions">
+              <button class="btn btn--primary btn--sm" type="button" id="play-btn">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M3 10v4a1 1 0 0 0 1 1h3l4 4V5L7 9H4a1 1 0 0 0-1 1Zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4Z"/></svg>
+                <span data-i18n="try.listen">Listen</span>
+              </button>
+              <button class="btn btn--ghost btn--sm" type="button" id="tour-btn">
+                <span class="globe" aria-hidden="true">🌍</span>
+                <span data-i18n="try.tour">Hear all 9 languages</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="cards" id="cards" role="list"></div>
+        </div>
+      </section>
+
+      <!-- STATS -->
+      <section class="stats" aria-label="KidsBenkyo in numbers">
+        <div class="stats__inner">
+          <div class="stat reveal"><b data-count="9">9</b><span data-i18n="stats.languages">languages</span></div>
+          <div class="stat reveal"><b data-count="21">21</b><span data-i18n="stats.lessons">picture lessons</span></div>
+          <div class="stat reveal"><b data-count="2">2</b><span data-i18n="stats.games">games</span></div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section how" aria-labelledby="how-title">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="how.eyebrow">How it works</p>
+          <h2 id="how-title" data-i18n="how.title">Little steps, big smiles.</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="phone phone--sm"><div class="phone__screen"><img data-shot="02_home" src="assets/img/shots/en/02_home.webp" alt="Home screen: choose the languages" width="540" height="960" loading="lazy" /></div></div>
+            <div class="step__text">
+              <span class="step__num" aria-hidden="true">1</span>
+              <h3 data-i18n="how.s1.title">Pick two languages</h3>
+              <p data-i18n="how.s1.body">Choose the language your child speaks and the one they are learning, or practise the family's own language.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <div class="phone phone--sm"><div class="phone__screen"><img data-shot="01_lesson" src="assets/img/shots/en/01_lesson.webp" alt="A lesson: one picture and the word in two languages" width="540" height="960" loading="lazy" /></div></div>
+            <div class="step__text">
+              <span class="step__num" aria-hidden="true">2</span>
+              <h3 data-i18n="how.s2.title">Tap, listen, repeat</h3>
+              <p data-i18n="how.s2.body">One word at a time, with a colourful picture. Hear it in both languages and move on at your child's own pace.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <div class="phone phone--sm"><div class="phone__screen"><img data-shot="03_play_and_learn" src="assets/img/shots/en/03_play_and_learn.webp" alt="Play and Learn: pop the bubble with the matching picture" width="540" height="960" loading="lazy" /></div></div>
+            <div class="step__text">
+              <span class="step__num" aria-hidden="true">3</span>
+              <h3 data-i18n="how.s3.title">Play to remember</h3>
+              <p data-i18n="how.s3.body">Games turn new words into play: pop bubbles, collect words and watch a friendly companion grow.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- LESSONS -->
+      <section class="section lessons" id="lessons" aria-labelledby="lessons-title">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="lessons.eyebrow">21 picture worlds</p>
+          <h2 id="lessons-title" data-i18n="lessons.title">From “hello” to the stars.</h2>
+          <p class="section__lead" data-i18n="lessons.lead">Everyday words little ones love, grouped into worlds to explore. Six lessons are free to use.</p>
+        </div>
+        <div class="filter reveal" role="tablist" aria-label="Filter lessons">
+          <button type="button" role="tab" aria-selected="true" data-filter="all" data-i18n="lessons.all">All</button>
+          <button type="button" role="tab" aria-selected="false" data-filter="free" data-i18n="lessons.free">Free</button>
+          <button type="button" role="tab" aria-selected="false" data-filter="premium" data-i18n="lessons.premium">Premium</button>
+        </div>
+        <ul class="worlds" id="worlds"></ul>
+      </section>
+
+      <!-- GAMES -->
+      <section class="section games" id="games" aria-labelledby="games-title">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="games.eyebrow">Two games</p>
+          <h2 id="games-title" data-i18n="games.title">Learning that feels like play.</h2>
+        </div>
+
+        <div class="game reveal">
+          <div class="game__media">
+            <div class="pop" id="pop">
+              <div class="pop__hud">
+                <span class="pop__stars" id="pop-stars" aria-live="polite">★ 0</span>
+                <button class="btn btn--ghost btn--xs" type="button" id="pop-replay" data-i18n="pop.replay">Hear again</button>
+              </div>
+              <p class="pop__prompt" id="pop-prompt" data-i18n="pop.start">Tap “Start” and listen!</p>
+              <div class="pop__field" id="pop-field"></div>
+              <button class="btn btn--primary pop__start" type="button" id="pop-start" data-i18n="pop.startBtn">Start</button>
+              <div class="confetti" id="confetti" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="game__text">
+            <span class="tag tag--free" data-i18n="games.free">Free</span>
+            <h3 data-i18n="games.pl.title">Play and Learn</h3>
+            <p data-i18n="games.pl.body">Hear a word and pop the bubble with the matching picture. A friendly companion grows as your child plays.</p>
+            <p class="game__try" data-i18n="games.pl.try">Try a mini version here, in the language you picked above.</p>
+          </div>
+        </div>
+
+        <div class="game game--flip reveal">
+          <div class="game__media">
+            <div class="run">
+              <img src="assets/img/adventure_run.webp" alt="Adventure Run" width="960" height="600" loading="lazy" />
+              <div class="phone phone--tilt"><div class="phone__screen"><img data-shot="04_adventure_run_ride" src="assets/img/shots/en/04_adventure_run_ride.webp" alt="Adventure Run: steer and collect words" width="540" height="960" loading="lazy" /></div></div>
+            </div>
+          </div>
+          <div class="game__text">
+            <span class="tag tag--premium" data-i18n="games.premium">Premium</span>
+            <h3 data-i18n="games.ar.title">Adventure Run</h3>
+            <p data-i18n="games.ar.body">A 3D run where your child steers a runner or vehicle and collects the words they hear, across six colourful worlds.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREENS CAROUSEL -->
+      <section class="section screens" aria-labelledby="screens-title">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="screens.eyebrow">A peek inside</p>
+          <h2 id="screens-title" data-i18n="screens.title">Bright, simple screens made for small hands.</h2>
+        </div>
+        <div class="carousel reveal">
+          <div class="carousel__track" id="carousel" tabindex="0" aria-label="App screens">
+            <figure class="slide"><div class="phone"><div class="phone__screen"><img data-shot="01_lesson" src="assets/img/shots/en/01_lesson.webp" alt="" width="540" height="960" loading="lazy" /></div></div><figcaption data-i18n="cap.lesson">Picture lessons</figcaption></figure>
+            <figure class="slide"><div class="phone"><div class="phone__screen"><img data-shot="06_categories" src="assets/img/shots/en/06_categories.webp" alt="" width="540" height="960" loading="lazy" /></div></div><figcaption data-i18n="cap.categories">21 worlds to explore</figcaption></figure>
+            <figure class="slide"><div class="phone"><div class="phone__screen"><img data-shot="03_play_and_learn" src="assets/img/shots/en/03_play_and_learn.webp" alt="" width="540" height="960" loading="lazy" /></div></div><figcaption data-i18n="cap.pop">Play and Learn</figcaption></figure>
+            <figure class="slide"><div class="phone"><div class="phone__screen"><img data-shot="05_adventure_run_lobby" src="assets/img/shots/en/05_adventure_run_lobby.webp" alt="" width="540" height="960" loading="lazy" /></div></div><figcaption data-i18n="cap.lobby">Choose a runner or vehicle</figcaption></figure>
+            <figure class="slide"><div class="phone"><div class="phone__screen"><img data-shot="07_lesson_ocean" src="assets/img/shots/en/07_lesson_ocean.webp" alt="" width="540" height="960" loading="lazy" /></div></div><figcaption data-i18n="cap.ocean">Ocean, space and more</figcaption></figure>
+            <figure class="slide"><div class="phone"><div class="phone__screen"><img data-shot="02_home" src="assets/img/shots/en/02_home.webp" alt="" width="540" height="960" loading="lazy" /></div></div><figcaption data-i18n="cap.home">Your language journey</figcaption></figure>
+          </div>
+          <div class="carousel__nav">
+            <button type="button" class="round" id="car-prev" aria-label="Previous">‹</button>
+            <button type="button" class="round" id="car-next" aria-label="Next">›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PARENTS -->
+      <section class="section parents" id="parents" aria-labelledby="parents-title">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="parents.eyebrow">For parents</p>
+          <h2 id="parents-title" data-i18n="parents.title">Made for children. Designed with parents.</h2>
+        </div>
+        <ul class="features">
+          <li class="feature reveal" style="--c:#EF4444"><span class="feature__icon" aria-hidden="true">🚫</span><h3 data-i18n="f.ads.t">No ads</h3><p data-i18n="f.ads.b">No advertising and no analytics tools inside the app.</p></li>
+          <li class="feature reveal" style="--c:#3B82F6"><span class="feature__icon" aria-hidden="true">👤</span><h3 data-i18n="f.acc.t">No accounts or chat</h3><p data-i18n="f.acc.b">No sign-up, no chat and no social features. Children can't contact anyone.</p></li>
+          <li class="feature reveal" style="--c:#22C55E"><span class="feature__icon" aria-hidden="true">✈️</span><h3 data-i18n="f.off.t">Works offline</h3><p data-i18n="f.off.b">Once installed, lessons and games work without an internet connection.</p></li>
+          <li class="feature reveal" style="--c:#F59E0B"><span class="feature__icon" aria-hidden="true">🔒</span><h3 data-i18n="f.gate.t">Parent gate &amp; PIN</h3><p data-i18n="f.gate.b">Settings and purchases sit behind a press-and-hold gate and a 4-digit PIN.</p></li>
+          <li class="feature reveal" style="--c:#8B5CF6"><span class="feature__icon" aria-hidden="true">⏰</span><h3 data-i18n="f.time.t">Screen-time limits</h3><p data-i18n="f.time.b">Set a daily limit and a bedtime. The app gently stops when time is up.</p></li>
+          <li class="feature reveal" style="--c:#EC4899"><span class="feature__icon" aria-hidden="true">🛡️</span><h3 data-i18n="f.priv.t">Private by design</h3><p><span data-i18n="f.priv.b">Progress is saved on the device, not on our servers.</span> <a href="privacy-policy/" data-i18n="f.priv.link">Read the privacy policy</a></p></li>
+        </ul>
+      </section>
+
+      <!-- PLANS -->
+      <section class="section plans" aria-labelledby="plans-title">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="plans.eyebrow">Free and Premium</p>
+          <h2 id="plans-title" data-i18n="plans.title">Start free. Grow with Premium.</h2>
+        </div>
+        <div class="plan-grid">
+          <div class="plan reveal">
+            <h3 data-i18n="plans.free.t">Free</h3>
+            <p data-i18n="plans.free.b">Greetings, Family, Numbers, Fruits, Colors and Shapes, plus the Play and Learn game.</p>
+          </div>
+          <div class="plan plan--premium reveal">
+            <h3 data-i18n="plans.prem.t">Premium</h3>
+            <p data-i18n="plans.prem.b">All 21 lessons and Adventure Run. An optional subscription that only a parent can start, in the protected parent area.</p>
+            <p class="plan__note" data-i18n="plans.prem.note">Google Play shows the price before you buy. Cancel any time in Google Play.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="faq.eyebrow">Questions</p>
+          <h2 id="faq-title" data-i18n="faq.title">Good to know</h2>
+        </div>
+        <div class="faq__list">
+          <details class="reveal"><summary data-i18n="faq.q1">Which languages are included?</summary><p data-i18n="faq.a1">Arabic, Chinese, English, French, German, Japanese, Korean, Spanish and Vietnamese. Pick any language your child speaks and any one they are learning.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q2">What age is KidsBenkyo for?</summary><p data-i18n="faq.a2">Children aged about 2 to 6. Big pictures, clear voices and simple taps mean little ones can play on their own, with grown-ups close by.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q3">Can my child buy something by accident?</summary><p data-i18n="faq.a3">No. Purchases and settings are only in the parent area, behind a press-and-hold gate and a 4-digit PIN that you choose.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q4">Does it need the internet?</summary><p data-i18n="faq.a4">No. Once installed, lessons and games work offline. A connection is only used when a parent buys or restores Premium.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q5">Which devices does it run on?</summary><p data-i18n="faq.a5">Android phones and tablets, through Google Play. It works in portrait and landscape.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q6">What data does the app collect?</summary><p><span data-i18n="faq.a6">Learning progress and settings stay on the device. There are no ads, no accounts and no tracking.</span> <a href="privacy-policy/" data-i18n="faq.a6link">Privacy policy</a></p></details>
+        </div>
+      </section>
+
+      <!-- FINAL CTA -->
+      <section class="final" aria-labelledby="final-title">
+        <div class="final__inner reveal">
+          <div class="final__stickers" aria-hidden="true">
+            <img src="assets/img/cut/animals_panda.webp" alt="" width="256" height="256" loading="lazy" />
+            <img src="assets/img/cut/space_star.webp" alt="" width="256" height="256" loading="lazy" />
+            <img src="assets/img/cut/animals_rabbit.webp" alt="" width="256" height="256" loading="lazy" />
+          </div>
+          <h2 id="final-title" data-i18n="final.title">Ready for their first words?</h2>
+          <p data-i18n="final.body">KidsBenkyo is coming soon to Google Play.</p>
+          <div class="hero__cta hero__cta--center">
+            <a class="btn btn--primary" href="#try" data-i18n="final.cta">Try a lesson again</a>
+            <a class="btn btn--ghost" href="mailto:kidsbenkyo@gmail.com" data-i18n="final.contact">Contact us</a>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <span class="wordmark wordmark--sm" aria-hidden="true"><span>K</span><span>i</span><span>d</span><span>s</span><span>B</span><span>e</span><span>n</span><span>k</span><span>y</span><span>o</span></span>
+        <nav aria-label="Footer">
+          <a href="privacy-policy/" data-i18n="footer.privacy">Privacy policy</a>
+          <a href="mailto:kidsbenkyo@gmail.com">kidsbenkyo@gmail.com</a>
+        </nav>
+        <p class="footer__small">© 2026 KidsBenkyo. <span data-i18n="footer.note">Google Play is a trademark of Google LLC.</span></p>
+      </div>
+    </footer>
+
+    <script src="assets/js/words.js" defer></script>
+    <script src="assets/js/i18n.js" defer></script>
+    <script src="assets/js/site.js" defer></script>
   </body>
 </html>
