@@ -66,6 +66,7 @@
     doc.lang = tag;
     doc.dir = isRtl() ? 'rtl' : 'ltr';
     document.querySelectorAll('[data-i18n]').forEach(function (el) { var v = t(el.getAttribute('data-i18n')); if (v != null) el.innerHTML = v; });
+    document.querySelectorAll('a[data-pp]').forEach(function (a) { a.setAttribute('href', 'privacy-policy/' + (tag === 'en' ? '' : tag + '/')); });
     document.querySelectorAll('img[data-shot]').forEach(function (img) { img.src = 'assets/img/shots/' + (tag === 'ja' ? 'ja' : 'en') + '/' + img.dataset.shot + '.webp'; });
     document.title = meta('title');
     document.querySelector('meta[name="description"]').setAttribute('content', meta('desc'));
