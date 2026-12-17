@@ -64,7 +64,7 @@ window.KB_I18N = {
     "faq.q7": "iPhone でも使えますか？", "faq.a7": "KidsBenkyo はまず Android で登場します。",
     "final.title": "はじめてのことば、はじめよう", "final.lead": "KidsBenkyo はまもなく Google Play に登場します。ご質問があれば、お気軽にご連絡ください。",
     "final.mail": "メールで問い合わせる",
-    "footer.tag": "まなぶ · あそぶ · そだつ", "footer.privacy": "プライバシーポリシー"
+    "footer.tag": "まなぶ · あそぶ · そだつ", "footer.privacy": "プライバシーポリシー", "footer.terms": "利用規約"
   },
 
   zh: {
@@ -121,7 +121,7 @@ window.KB_I18N = {
     "faq.q7": "iPhone 可以用吗？", "faq.a7": "KidsBenkyo 将首先在 Android 上推出。",
     "final.title": "准备好说第一个词了吗？", "final.lead": "KidsBenkyo 即将登陆 Google Play。有任何问题，欢迎联系我们。",
     "final.mail": "给我们发邮件",
-    "footer.tag": "学习 · 玩耍 · 成长", "footer.privacy": "隐私政策"
+    "footer.tag": "学习 · 玩耍 · 成长", "footer.privacy": "隐私政策", "footer.terms": "使用条款"
   },
 
   ko: {
@@ -178,7 +178,7 @@ window.KB_I18N = {
     "faq.q7": "아이폰에서도 쓸 수 있나요?", "faq.a7": "KidsBenkyo는 Android에 먼저 출시돼요.",
     "final.title": "첫 단어, 시작할 준비 됐나요?", "final.lead": "KidsBenkyo가 곧 Google Play에 출시돼요. 궁금한 점이 있으면 언제든 연락 주세요.",
     "final.mail": "이메일 보내기",
-    "footer.tag": "배우고 · 놀고 · 자라요", "footer.privacy": "개인정보 처리방침"
+    "footer.tag": "배우고 · 놀고 · 자라요", "footer.privacy": "개인정보 처리방침", "footer.terms": "이용약관"
   },
 
   es: {
@@ -235,7 +235,7 @@ window.KB_I18N = {
     "faq.q7": "¿Está KidsBenkyo en iPhone?", "faq.a7": "KidsBenkyo llegará primero a Android.",
     "final.title": "¿Listos para la primera palabra?", "final.lead": "KidsBenkyo llegará muy pronto a Google Play. ¿Tienes preguntas? Nos encantará leerte.",
     "final.mail": "Escríbenos",
-    "footer.tag": "Aprende · Juega · Crece", "footer.privacy": "Política de privacidad"
+    "footer.tag": "Aprende · Juega · Crece", "footer.privacy": "Política de privacidad", "footer.terms": "Condiciones de uso"
   },
 
   fr: {
@@ -292,7 +292,7 @@ window.KB_I18N = {
     "faq.q7": "KidsBenkyo est-il sur iPhone ?", "faq.a7": "KidsBenkyo arrive d'abord sur Android.",
     "final.title": "Prêts pour le premier mot ?", "final.lead": "KidsBenkyo arrive bientôt sur Google Play. Une question ? Écrivez-nous, avec plaisir.",
     "final.mail": "Nous écrire",
-    "footer.tag": "Apprendre · Jouer · Grandir", "footer.privacy": "Politique de confidentialité"
+    "footer.tag": "Apprendre · Jouer · Grandir", "footer.privacy": "Politique de confidentialité", "footer.terms": "Conditions d’utilisation"
   },
 
   de: {
@@ -349,7 +349,7 @@ window.KB_I18N = {
     "faq.q7": "Gibt es KidsBenkyo fürs iPhone?", "faq.a7": "KidsBenkyo erscheint zuerst für Android.",
     "final.title": "Bereit für das erste Wort?", "final.lead": "KidsBenkyo kommt bald zu Google Play. Fragen? Wir freuen uns auf deine Nachricht.",
     "final.mail": "Schreib uns",
-    "footer.tag": "Lernen · Spielen · Wachsen", "footer.privacy": "Datenschutzerklärung"
+    "footer.tag": "Lernen · Spielen · Wachsen", "footer.privacy": "Datenschutzerklärung", "footer.terms": "Nutzungsbedingungen"
   },
 
   vi: {
@@ -406,7 +406,7 @@ window.KB_I18N = {
     "faq.q7": "Có KidsBenkyo trên iPhone không?", "faq.a7": "KidsBenkyo sẽ ra mắt trên Android trước.",
     "final.title": "Sẵn sàng cho từ đầu tiên chưa?", "final.lead": "KidsBenkyo sắp có mặt trên Google Play. Có câu hỏi? Chúng tôi rất vui được nghe bạn.",
     "final.mail": "Gửi email",
-    "footer.tag": "Học · Chơi · Lớn", "footer.privacy": "Chính sách quyền riêng tư"
+    "footer.tag": "Học · Chơi · Lớn", "footer.privacy": "Chính sách quyền riêng tư", "footer.terms": "Điều khoản sử dụng"
   },
 
   ar: {
@@ -463,7 +463,7 @@ window.KB_I18N = {
     "faq.q7": "هل KidsBenkyo متاح على iPhone؟", "faq.a7": "سيصدر KidsBenkyo أولًا على Android.",
     "final.title": "هل أنتم مستعدون للكلمة الأولى؟", "final.lead": "سيصل KidsBenkyo قريبًا إلى Google Play. لديك سؤال؟ يسعدنا أن نسمع منك.",
     "final.mail": "راسلنا",
-    "footer.tag": "تعلّم · العب · انمُ", "footer.privacy": "سياسة الخصوصية"
+    "footer.tag": "تعلّم · العب · انمُ", "footer.privacy": "سياسة الخصوصية", "footer.terms": "شروط الاستخدام"
   },
 
   hi: {
@@ -520,7 +520,7 @@ window.KB_I18N = {
     "faq.q7": "क्या KidsBenkyo iPhone पर है?", "faq.a7": "KidsBenkyo पहले Android पर आ रहा है।",
     "final.title": "पहले शब्द के लिए तैयार?", "final.lead": "KidsBenkyo जल्द ही Google Play पर आ रहा है। कोई सवाल? हमें आपसे सुनकर ख़ुशी होगी।",
     "final.mail": "हमें ईमेल करें",
-    "footer.tag": "सीखो · खेलो · बढ़ो", "footer.privacy": "गोपनीयता नीति"
+    "footer.tag": "सीखो · खेलो · बढ़ो", "footer.privacy": "गोपनीयता नीति", "footer.terms": "उपयोग की शर्तें"
   },
 
   ne: {
@@ -577,7 +577,7 @@ window.KB_I18N = {
     "faq.q7": "KidsBenkyo iPhone मा छ?", "faq.a7": "KidsBenkyo पहिले Android मा आउँदैछ।",
     "final.title": "पहिलो शब्दका लागि तयार?", "final.lead": "KidsBenkyo छिट्टै Google Play मा आउँदैछ। केही प्रश्न छ? हामीलाई लेख्नुहोस्।",
     "final.mail": "इमेल गर्नुहोस्",
-    "footer.tag": "सिक · खेल · बढ", "footer.privacy": "गोपनीयता नीति"
+    "footer.tag": "सिक · खेल · बढ", "footer.privacy": "गोपनीयता नीति", "footer.terms": "प्रयोगका सर्तहरू"
   },
 
   bn: {
@@ -634,7 +634,7 @@ window.KB_I18N = {
     "faq.q7": "KidsBenkyo কি iPhone-এ আছে?", "faq.a7": "KidsBenkyo প্রথমে Android-এ আসছে।",
     "final.title": "প্রথম শব্দের জন্য তৈরি?", "final.lead": "KidsBenkyo শিগগিরই Google Play-তে আসছে। কোনো প্রশ্ন? আমাদের লিখুন।",
     "final.mail": "আমাদের ইমেল করুন",
-    "footer.tag": "শেখো · খেলো · বড় হও", "footer.privacy": "গোপনীয়তা নীতি"
+    "footer.tag": "শেখো · খেলো · বড় হও", "footer.privacy": "গোপনীয়তা নীতি", "footer.terms": "ব্যবহারের শর্তাবলি"
   },
 
   fil: {
@@ -691,7 +691,7 @@ window.KB_I18N = {
     "faq.q7": "Nasa iPhone ba ang KidsBenkyo?", "faq.a7": "Sa Android unang darating ang KidsBenkyo.",
     "final.title": "Handa na ba sa unang salita?", "final.lead": "Malapit nang dumating ang KidsBenkyo sa Google Play. May tanong? Ikatutuwa naming marinig ka.",
     "final.mail": "Mag-email sa amin",
-    "footer.tag": "Matuto · Maglaro · Lumaki", "footer.privacy": "Patakaran sa privacy"
+    "footer.tag": "Matuto · Maglaro · Lumaki", "footer.privacy": "Patakaran sa privacy", "footer.terms": "Mga tuntunin sa paggamit"
   },
 
   id: {
@@ -748,7 +748,7 @@ window.KB_I18N = {
     "faq.q7": "Apakah KidsBenkyo ada di iPhone?", "faq.a7": "KidsBenkyo hadir lebih dulu di Android.",
     "final.title": "Siap untuk kata pertama?", "final.lead": "KidsBenkyo segera hadir di Google Play. Ada pertanyaan? Kami senang mendengar dari Anda.",
     "final.mail": "Kirim email",
-    "footer.tag": "Belajar · Bermain · Tumbuh", "footer.privacy": "Kebijakan privasi"
+    "footer.tag": "Belajar · Bermain · Tumbuh", "footer.privacy": "Kebijakan privasi", "footer.terms": "Ketentuan penggunaan"
   },
 
   my: {
@@ -805,6 +805,6 @@ window.KB_I18N = {
     "faq.q7": "KidsBenkyo က iPhone မှာ ရှိလား။", "faq.a7": "KidsBenkyo ကို Android မှာ အရင်ဆုံး ထုတ်ပါမယ်။",
     "final.title": "ပထမဆုံး စကားလုံးအတွက် အဆင်သင့်ဖြစ်ပြီလား။", "final.lead": "KidsBenkyo မကြာမီ Google Play မှာ ရောက်လာပါမယ်။ မေးစရာရှိရင် ဆက်သွယ်ပါ။",
     "final.mail": "အီးမေးလ် ပို့ပါ",
-    "footer.tag": "သင်ယူ · ကစား · ကြီးထွား", "footer.privacy": "ကိုယ်ရေးအချက်အလက် မူဝါဒ"
+    "footer.tag": "သင်ယူ · ကစား · ကြီးထွား", "footer.privacy": "ကိုယ်ရေးအချက်အလက် မူဝါဒ", "footer.terms": "အသုံးပြုမှု စည်းမျဉ်းများ"
   }
 };

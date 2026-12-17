@@ -161,6 +161,7 @@
     var f = TOPICS.friends[ui] || TOPICS.friends.en || {};
     document.querySelectorAll('[data-friend]').forEach(function (el) { el.textContent = f[el.dataset.friend] || el.textContent; });
     document.querySelectorAll('a[data-pp]').forEach(function (a) { a.setAttribute('href', 'privacy-policy/' + (tag === 'en' ? '' : tag + '/')); });
+    document.querySelectorAll('a[data-tou]').forEach(function (a) { a.setAttribute('href', 'terms/' + (tag === 'en' ? '' : tag + '/')); });
     document.title = t('meta.title') || document.title;
     var d = t('meta.desc'); if (d) document.querySelector('meta[name="description"]').setAttribute('content', d);
     if (target === ui) target = ui === 'ja' ? 'en' : 'ja';
